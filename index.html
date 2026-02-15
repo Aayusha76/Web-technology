@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hamro Municipality</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">Hamro Municipality</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">All Events</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+<a href="add-event.html" class="primary-btn">Add New Event</a>
+    </nav>
+
+    
+   <!-- HERO -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <h1>Welcome to Hamro Municipality</h1>
+        <p>Empowering community through transparency, culture and development.</p>
+        <a href="events.html" class="hero-btn">Explore Events</a>
+    </div>
+</section>
+
+
+    <!-- IMAGE CAROUSEL -->
+<section class="carousel-section">
+    <h2 class="carousel-title">Explore Our Beautiful Municipality</h2>
+
+    <div class="carousel-wrapper">
+        <div class="carousel-track">
+            <!-- Original Images -->
+            <img src="assets/KathmanduVisit1.webp" alt="">
+            <img src="assets/KathmanduVisit2.webp" alt="">
+            <img src="assets/KathmanduVisit3.webp" alt="">
+            <img src="assets/KathmanduVisit4.webp" alt="">
+            <img src="assets/KathmanduVisit5.webp" alt="">
+            <img src="assets/KathmanduVisit6.webp" alt="">
+
+            <!-- Duplicate Images for Infinite Loop -->
+            <img src="assets/KathmanduVisit1.webp" alt="">
+            <img src="assets/KathmanduVisit2.webp" alt="">
+            <img src="assets/KathmanduVisit3.webp" alt="">
+            <img src="assets/KathmanduVisit4.webp" alt="">
+            <img src="assets/KathmanduVisit5.webp" alt="">
+            <img src="assets/KathmanduVisit6.webp" alt="">
+        </div>
+    </div>
+</section>
+
+
+    <!-- UPCOMING EVENTS -->
+    <section class="dashboard">
+        <h2>Upcoming Events</h2>
+        <div id="eventsContainer" class="events-container"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+    <div class="footer-container">
+
+        <!-- About Municipality -->
+        <div class="footer-column">
+            <h3>Hamro Municipality</h3>
+            <p>
+                Hamro Municipality is committed to sustainable development,
+                transparency, and community welfare. We aim to provide quality
+                public services and foster cultural, social, and economic growth.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">All Events</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-column">
+            <h4>Contact Us</h4>
+            <p>📍 Hamro Municipality Office</p>
+            <p>Ward No. 5, Main Street</p>
+            <p>📞 +977-9800000000</p>
+            <p>✉ info@hamromunicipality.gov</p>
+        </div>
+
+        <!-- Office Hours -->
+        <div class="footer-column">
+            <h4>Office Hours</h4>
+            <p>Sunday – Friday</p>
+            <p>10:00 AM – 5:00 PM</p>
+            <p>Saturday: Closed</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            © 2026 Hamro Municipality. All Rights Reserved.
+            | Designed & Developed by Aayusha Khadka
+        </p>
+    </div>
+</footer>
+
+
+    <!-- MODAL -->
+    <div id="eventModal" class="modal">
+        <div class="modal-content">
+            <span id="closeModalBtn" class="close">&times;</span>
+            <h2>Create New Event</h2>
+            <form id="eventForm">
+                <input type="hidden" id="eventId" />
+
+                <label>Event Name</label>
+                <input type="text" id="eventName" required>
+
+                <label>Date</label>
+                <input type="date" id="eventDate" required>
+
+                <label>Location</label>
+                <input type="text" id="eventLocation" required>
+
+                <label>Description</label>
+                <textarea id="eventDescription" required></textarea>
+
+                <button type="submit" class="primary-btn">Save Event</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
